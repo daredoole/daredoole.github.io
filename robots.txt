@@ -26,3 +26,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://daredoole.github.io/scrollback/sitemap.xml
+Sitemap: https://daredoole.github.io/sitemap.xml
