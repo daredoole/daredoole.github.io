@@ -1,4 +1,4 @@
-# Scrollback has no user data to crawl: uploads never leave the visitor's browser.
+# Scrollback has no user data to crawl: exports are processed in the visitor's browser.
 # Apply Scrollback’s crawler preferences only to this project.
 User-agent: GPTBot
 User-agent: ChatGPT-User
